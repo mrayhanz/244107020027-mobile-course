@@ -70,12 +70,6 @@ Jangan bagikan AAB, APK, keystore, password, atau token secara publik.
 - Screenshot yang sudah disamarkan.
 - Catatan tester dan versi build.
 
-## 5. Keputusan rilis
-
-[TAHAN / LANJUT] perluasan distribusi.
-
-Alasan dan bukti: [ISI_SETELAH_TRIAGE].
-
 ## Refleksi
 
 1. Bukti sebelum perluas beta: instalasi nyata, event Analytics, crash-free, laporan tester.
