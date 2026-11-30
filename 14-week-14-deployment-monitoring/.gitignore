@@ -39,7 +39,8 @@ app.*.symbols
 # Obfuscation related
 app.*.map.json
 
-# Android Studio will place build artifacts here
+# Firebase config, add manually from Firebase Console
+/android/app/google-services.json
 /android/app/debug
 /android/app/profile
 /android/app/release
